@@ -1,0 +1,126 @@
+body{
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#form-grid{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    color: rgb(0, 0, 0);
+    width: 500px;
+    height: 60vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: repeat(7,1fr);
+    padding: 5%;
+    text-align: center;
+    grid-gap: 20px;
+    border-radius: 30px;
+    box-shadow: black 0px 0px 30px;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#inp-nome{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding-left: 10px;
+    height: 30px;
+}
+
+#inp-endereco{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding-left: 10px;
+    height: 30px;
+}
+
+#inp-cep{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding-left: 10px;
+    height: 30px;
+}
+
+#inp-cpf{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding-left: 10px;
+    height: 30px;
+}
+
+#inp-telefone{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding-left: 10px;
+    height: 30px;
+}
+
+#inp-cnpj{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding-left: 10px;
+    height: 30px;
+}
+
+#inp-codigo{
+    border-radius: 30px;
+    border: 1px solid black;
+    padding-left: 10px; 
+    height: 30px;
+}
+
+#btn-enviar{
+    grid-column: 1/3;
+    margin-top: 10%;
+    height: 10vh;
+    border-radius: 30px;
+    background-color: brown;
+    border: 0;
+    box-shadow: black 0px 0px 10px;
+    color: white;
+    font-size: 30px;
+    transition: 0.4s;
+}
+
+label{
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+#btn-enviar:hover{
+    color: black;
+    box-shadow: brown 0px 0px 10px;
+    background-color: white;
+}
+
+
+#aviso{
+  font-size: 10px;
+  border: solid black;
+  padding: 10px;
+  text-align: center;
+  width: 300px;
+  background-color: white;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-family: Arial, Helvetica, sans-serif;
+  
+}
+
+#fundo-aviso{
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.4);
+}
